@@ -1,0 +1,6 @@
+{
+  "name": "Bóveda",
+  "description": "Sistema de almacenamiento privado con dos bóvedas independientes, cifrado AES-256-GCM por archivo, derivación Argon2id, recuperación segura y unidad virtual Android DocumentsProvider.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

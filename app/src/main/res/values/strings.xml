@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Bóveda</string>
+    <string name="virtual_drive_title">Bóveda</string>
+    <string name="vault_primary_title">Bóveda principal</string>
+    <string name="vault_primary_summary">Control total: cifrado, descifrado, organización y edición.</string>
+    <string name="vault_secondary_title">Segunda bóveda</string>
+    <string name="vault_secondary_summary">Solo anexión: protege archivos existentes contra modificaciones.</string>
+    <string name="action_lock_vault">BLOQUEAR BÓVEDA</string>
+    <string name="action_unlock_vault">Desbloquear bóveda</string>
+    <string name="action_setup_vault">Configurar bóveda</string>
+    <string name="action_reset_master_key">Restablecer llave maestra</string>
+    <string name="action_export_decrypted">Exportar descifrado</string>
+    <string name="action_export_encrypted">Exportar cifrado</string>
+    <string name="title_security_audit">Verificación de seguridad</string>
+    <string name="nav_files">Archivos</string>
+    <string name="nav_trash">Papelera</string>
+    <string name="nav_audit">Verificación</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="doc_provider_root_primary">Bóveda — Principal</string>
+    <string name="doc_provider_root_secondary">Bóveda — Segunda (Protegida)</string>
+    <string name="settings_block_screenshots_title">Bloquear capturas y grabaciones de pantalla</string>
+    <string name="settings_block_screenshots_desc">Impide realizar capturas de pantalla y grabaciones de vídeo mientras se muestran contenidos protegidos de la bóveda.</string>
+</resources>
